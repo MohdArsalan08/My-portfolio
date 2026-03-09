@@ -19,3 +19,4 @@ If you are developing a production application, we recommend using TypeScript wi
 # my-portfolio
 my-portfolio
 >>>>>>> 86d45b3e523722f5421688521fdcd25c75badd76
+>>>>>>> mohdarsalan.netlify.app
